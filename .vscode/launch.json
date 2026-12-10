@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter • Pixel API 35",
+      "type": "dart",
+      "request": "launch",
+      "deviceId": "emulator-5554",
+      "preLaunchTask": "Iniciar Pixel API 35"
+    }
+  ]
+}
